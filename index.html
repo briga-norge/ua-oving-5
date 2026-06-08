@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hjemmelekse 5 — Lokativ, любити, verb og adjektiv</title>
+<style>
+  :root {
+    --website-blue: #0057B7;
+    --website-blue-dark: #004494;
+    --website-blue-pale: #EAF3FF;
+    --website-yellow: #FFD500;
+    --website-yellow-pale: #FFF9D9;
+    --website-teal: #0B8EA3;
+    --warm-page: #F4F2EC;
+    --warm-card: #FFFFFF;
+    --warm-card-2: #F8F6F0;
+    --ink: #073A73;
+    --muted: #4D4D4D;
+    --line: #8CB4E8;
+    --berry: var(--website-blue);
+    --rose: var(--website-blue);
+    --cream: var(--warm-page);
+    --gold: var(--website-yellow);
+    --gold-pale: var(--website-yellow-pale);
+    --header-font: Arial, Helvetica, sans-serif;
+    --body-font: Arial, Helvetica, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body-font);color:var(--ink);background:var(--cream);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:30px 24px 60px}
+
+  header.intro{
+    background:var(--website-blue);color:white;padding:36px 32px;
+    border-radius:0 0 14px 14px;margin-bottom:28px;
+    position:relative;overflow:hidden;
+    box-shadow:0 3px 0 var(--website-yellow);
+  }
+  header.intro::before{content:'';position:absolute;top:0;left:0;width:8px;height:50%;background:var(--website-teal)}
+  header.intro::after{content:'';position:absolute;top:50%;left:0;width:8px;height:50%;background:var(--website-yellow)}
+  header.intro .kicker{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--website-yellow);font-weight:700;margin-bottom:10px}
+  header.intro h1{font-size:38px;line-height:1.1;margin-bottom:8px}
+  header.intro .subtitle{font-style:italic;font-size:18px;color:rgba(255,255,255,.85);margin-bottom:20px}
+  header.intro .meta{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.75);border-top:1px solid rgba(255,255,255,.2);padding-top:14px}
+  header.intro .meta strong{color:var(--website-yellow);font-weight:600}
+
+  .lead-blurb{
+    background:white;border-left:4px solid var(--berry);
+    padding:18px 24px;border-radius:8px;margin-bottom:28px;
+    font-style:italic;color:var(--ink);font-size:16px;line-height:1.6;
+  }
+  .lead-blurb strong{color:var(--berry);font-style:normal;font-weight:700}
+
+  .theory{
+    background:white;border:1.5px solid var(--line);
+    border-radius:12px;padding:28px 30px;margin-bottom:30px;
+  }
+  .theory h2{font-size:26px;color:var(--ink);margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--website-yellow)}
+  .theory h3{font-size:19px;color:var(--berry);margin-top:22px;margin-bottom:10px}
+  .theory p{margin-bottom:10px;line-height:1.65}
+  .theory .uk{font-weight:700;color:var(--ink)}
+  .theory ul{margin:8px 0 12px 22px}
+  .theory li{margin-bottom:6px;line-height:1.6}
+  .theory table{width:100%;border-collapse:collapse;margin:12px 0;background:var(--warm-card-2);border-radius:6px;overflow:hidden}
+  .theory th,.theory td{border:1px solid var(--line);padding:9px 12px;text-align:left;font-size:15px}
+  .theory th{background:var(--website-blue-pale);color:var(--ink)}
+  .theory .tip-mini{background:var(--gold-pale);border-left:3px solid var(--gold);padding:10px 14px;margin:12px 0;border-radius:0 6px 6px 0;font-size:14px}
+
+  .block-divider{
+    background:var(--website-blue);color:white;border-radius:10px;
+    padding:16px 24px;margin:36px 0 20px;
+    box-shadow:0 3px 0 var(--website-yellow);
+  }
+  .block-divider .label{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--website-yellow);font-weight:700;margin-bottom:4px}
+  .block-divider h2{font-size:24px;line-height:1.2}
+
+  .task{background:var(--warm-card);border:1.5px solid var(--line);border-radius:12px;padding:26px 28px;margin-bottom:22px}
+  .task-header{display:flex;align-items:flex-start;gap:18px;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .task-num{background:var(--website-yellow);color:#000;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;flex-shrink:0}
+  .task-title-box{flex:1}
+  .task-title-box h2{font-size:21px;color:var(--ink);margin-bottom:4px;line-height:1.2}
+  .task-title-box .uk-title{font-size:14px;color:var(--rose);font-style:italic}
+  .task-meta{display:flex;gap:12px;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-top:6px;flex-wrap:wrap}
+  .task-meta .pill{background:var(--website-yellow);color:#000;padding:3px 10px;border-radius:12px;font-weight:600}
+  .task-instruction{color:var(--ink);margin-bottom:14px;line-height:1.55;font-size:15px}
+  .task-instruction .uk-inst{display:block;color:var(--rose);font-style:italic;font-size:14px;margin-top:2px}
+  .task-instruction strong{color:var(--berry)}
+
+  .model{background:var(--warm-card-2);border-left:4px solid var(--website-yellow);border-radius:8px;padding:12px 16px;margin-bottom:14px;font-size:14px}
+  .model .label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--berry);font-weight:700;margin-bottom:4px}
+  .model .uk-text{font-weight:700;font-size:16px;color:var(--ink)}
+  .model .no-text{font-style:italic;color:var(--muted);margin-top:3px}
+
+  .exercise{margin-top:10px}
+  .ex-row{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);flex-wrap:wrap}
+  .ex-row:last-child{border-bottom:none}
+  .ex-num{color:var(--rose);font-weight:700;font-size:14px;min-width:22px}
+  .ex-prompt{flex:1;min-width:200px;font-size:16px;line-height:1.5}
+  .ex-prompt .uk{font-weight:700;color:var(--ink)}
+  .ex-prompt em{color:var(--muted);font-size:13px;font-style:italic}
+
+  input[type="text"]{border:none;border-bottom:2px solid var(--website-blue);background:transparent;font-size:16px;color:var(--ink);padding:4px 6px;min-width:130px;outline:none;transition:background .2s}
+  input[type="text"]:focus{background:var(--website-yellow-pale);border-bottom-color:var(--website-yellow)}
+  input[type="text"].short{min-width:80px;max-width:120px}
+  input[type="text"].tiny{min-width:50px;max-width:70px;text-align:center}
+  input[type="text"].long{min-width:220px}
+  input[type="text"].xlong{min-width:300px;width:100%}
+
+  table.task-table{width:100%;border-collapse:collapse;margin:10px 0;background:white}
+  table.task-table th,table.task-table td{border:1px solid var(--line);padding:9px 11px;vertical-align:middle;text-align:left}
+  table.task-table th{background:var(--website-blue-pale);color:var(--ink);font-size:14px}
+  table.task-table .uk{font-weight:700;color:var(--ink)}
+
+  .word-bank{background:var(--gold-pale);border:1px dashed var(--gold);border-radius:8px;padding:12px 14px;margin:10px 0;font-size:15px;line-height:1.9}
+  .word-bank .pill{display:inline-block;background:white;border:1px solid var(--website-blue);color:var(--ink);border-radius:999px;padding:3px 10px;margin:2px;font-weight:700}
+
+  .mc-question{margin-bottom:12px;padding:11px 14px;background:var(--warm-card-2);border-radius:8px}
+  .mc-question .q{font-weight:700;margin-bottom:6px;color:var(--ink)}
+  .mc-options{display:flex;flex-direction:column;gap:5px}
+  .mc-option{display:flex;align-items:center;gap:10px;padding:7px 10px;background:white;border-radius:6px;cursor:pointer;font-size:15px}
+  .mc-option:hover{background:var(--gold-pale)}
+  .mc-option input[type="radio"]{accent-color:var(--berry)}
+
+  .tip-box{background:var(--gold-pale);border-left:3px solid var(--gold);padding:11px 16px;border-radius:0 6px 6px 0;margin-top:12px;font-size:13px;color:var(--ink);line-height:1.55}
+  .tip-box strong{color:var(--berry)}
+
+  .answer-key-toggle{margin-top:14px;padding:8px 14px;background:white;border:1.5px solid var(--website-blue);color:var(--website-blue);border-radius:20px;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s}
+  .answer-key-toggle:hover{background:var(--website-blue);color:white}
+  .answer-key{display:none;margin-top:12px;padding:14px 18px;background:var(--website-blue-pale);border-left:3px solid var(--website-yellow);border-radius:0 6px 6px 0;font-size:14px;line-height:1.7;color:var(--ink)}
+  .answer-key.shown{display:block}
+  .answer-key strong{color:var(--website-blue-dark)}
+  .answer-key code{background:white;padding:1px 6px;border-radius:3px;font-style:italic;font-family:var(--body-font)}
+
+  /* AUDIO */
+  .audio-box{background:var(--website-blue-pale);border-left:4px solid var(--website-blue);border-radius:8px;padding:14px 18px;margin:14px 0 18px;font-size:14px;color:var(--ink)}
+  .audio-box strong{color:var(--website-blue-dark)}
+  .audio-box audio{width:100%;margin-top:10px}
+  .audio-note{color:var(--muted);font-size:13px;margin-top:6px;font-style:italic}
+
+  .vocab{background:white;border:1.5px solid var(--line);border-radius:12px;padding:26px 28px;margin-top:30px}
+  .vocab h2{font-size:26px;color:var(--ink);margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--website-yellow)}
+  .vocab h3{font-size:20px;color:var(--berry);margin-top:22px;margin-bottom:10px}
+  .vocab table{width:100%;border-collapse:collapse;background:white;margin-top:8px}
+  .vocab th,.vocab td{border:1px solid var(--line);padding:8px 11px;text-align:left;font-size:14px}
+  .vocab th{background:var(--website-blue-pale);color:var(--ink);font-weight:700}
+  .vocab td.uk{font-weight:700;color:var(--ink)}
+  .vocab td.kjonn{text-align:center;font-weight:700;color:var(--berry);width:90px}
+  .vocab td.kjonn.m{color:#0057B7}
+  .vocab td.kjonn.f{color:#C2185B}
+  .vocab td.kjonn.n{color:#00897B}
+  .vocab td.kjonn.pl{color:#6A1B9A}
+
+  footer{margin-top:36px;padding:24px;background:var(--website-blue);color:white;border-radius:12px;text-align:center;border-top:8px solid var(--website-yellow)}
+  footer .mantra{font-style:italic;font-size:18px;color:var(--website-yellow);margin-bottom:6px}
+  footer p{font-size:13px;color:rgba(255,255,255,.85)}
+
+  .floating-keyboard{position:fixed;right:18px;bottom:18px;z-index:9999}
+  .keyboard-toggle{background:var(--website-blue);color:white;border:none;border-radius:24px;padding:10px 16px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+  .keyboard-toggle:hover{background:var(--website-blue-dark)}
+  .keyboard-panel{display:none;margin-top:10px;background:white;border:2px solid var(--website-blue);border-radius:14px;padding:12px;max-width:470px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+  .keyboard-panel.open{display:block}
+  .keyboard-help{font-size:12px;color:var(--muted);margin-bottom:8px;line-height:1.4}
+  .keyboard-row{display:flex;gap:6px;margin-bottom:6px;flex-wrap:wrap}
+  .keyboard-row:last-child{margin-bottom:0}
+  .keyboard-row button{min-width:34px;min-height:34px;border:1px solid var(--line);background:var(--website-yellow-pale);color:var(--ink);border-radius:8px;font-size:17px;font-weight:700;cursor:pointer}
+  .keyboard-row button:hover{background:var(--website-yellow)}
+  .keyboard-row button.keyboard-wide{min-width:72px;font-size:14px}
+
+  @media print{.floating-keyboard{display:none!important}.answer-key-toggle{display:none}.answer-key{display:none!important}.task,.theory,.block-divider{page-break-inside:avoid;box-shadow:none}body{background:white}}
+  @media (max-width:640px){.wrap{padding:16px 12px 40px}header.intro{padding:24px 20px}header.intro h1{font-size:28px}.task,.theory,.vocab{padding:20px 18px}.task-title-box h2{font-size:18px}.floating-keyboard{left:10px;right:10px;bottom:10px}.keyboard-panel{max-width:100%;max-height:45vh;overflow-y:auto}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<!-- HEADER -->
+<header class="intro">
+  <div class="kicker">Hjemmelekse 5 · Praktyka</div>
+  <h1>Де? Любити. Verb og adjektiv</h1>
+  <div class="subtitle">Lokativ · любити + inf/subst · сидіти, читати, працювати, дивитися · adjektiv</div>
+  <div class="meta">
+    <span><strong>Tid:</strong> ca. 90 minutter</span>
+    <span><strong>Nivå:</strong> A1</span>
+    <span><strong>Blokker:</strong> 4 · 18 oppgaver</span>
+  </div>
+</header>
+
+<!-- LEAD -->
+<div class="lead-blurb">
+  Denne hjemmeleksen bygger videre på teksten <strong>«У квартирі»</strong>. Vi øver fire ting: spørsmålet <strong>Де?</strong> med preposisjonene <strong>у / на</strong> (lokativ), verbet <strong>любити</strong> + infinitiv eller substantiv, fem verb fra teksten, og adjektiver som bøyer seg etter kjønn (<strong>затишна, приємна, мала</strong>).
+</div>
+
+<!-- ====================== TEORI ====================== -->
+<section class="theory">
+  <h2>Grammatikk — kort og presist</h2>
+
+  <h3>1. Lokativ — Де? + у / на</h3>
+  <p>Spørsmålet <span class="uk">Де?</span> (Hvor?) krever et svar med <strong>lokativ</strong> (місцевий відмінок) etter preposisjonene <span class="uk">у / в</span> eller <span class="uk">на</span>. Ordet endrer endelse.</p>
+  <table>
+    <tr><th>Ordbokform</th><th>Lokativ (Де?)</th><th>Norsk</th></tr>
+    <tr><td><span class="uk">квартира</span></td><td><span class="uk">у квартирі</span></td><td>i leiligheten</td></tr>
+    <tr><td><span class="uk">кімната</span></td><td><span class="uk">у кімнаті</span></td><td>i rommet</td></tr>
+    <tr><td><span class="uk">вітальня</span></td><td><span class="uk">у вітальні</span></td><td>i stuen</td></tr>
+    <tr><td><span class="uk">кухня</span></td><td><span class="uk">на кухні</span></td><td>på kjøkkenet</td></tr>
+    <tr><td><span class="uk">стіл</span></td><td><span class="uk">на столі</span></td><td>på bordet</td></tr>
+    <tr><td><span class="uk">місто</span></td><td><span class="uk">у місті</span></td><td>i byen</td></tr>
+  </table>
+  <p><strong>A1-endinger:</strong></p>
+  <ul>
+    <li>-а → -і &nbsp;(<span class="uk">квартира → у квартирі</span>)</li>
+    <li>-я → -і &nbsp;(<span class="uk">вітальня → у вітальні</span>)</li>
+    <li>-о → -і &nbsp;(<span class="uk">місто → у місті</span>)</li>
+    <li>konsonant → -і &nbsp;(<span class="uk">стіл → на столі</span>)</li>
+  </ul>
+  <div class="tip-mini"><strong>Sted ≠ retning:</strong> <span class="uk">Де?</span> = sted (rolig) → lokativ. <span class="uk">Куди?</span> = retning (bevegelse) → andre former. <span class="uk">Я у кімнаті</span> vs. <span class="uk">Я йду до кімнати</span>.</div>
+
+  <h3>2. Любити + infinitiv eller substantiv</h3>
+  <p>Verbet <span class="uk">любити</span> brukes på to måter:</p>
+  <ul>
+    <li><strong>Любити + infinitiv</strong> — når man liker å <em>gjøre</em> noe: <span class="uk">Я люблю читати.</span></li>
+    <li><strong>Любити + substantiv</strong> — når man liker en <em>ting</em>: <span class="uk">Я люблю каву.</span></li>
+  </ul>
+  <table>
+    <tr><th>Person</th><th>Form</th><th>Norsk</th></tr>
+    <tr><td><span class="uk">я</span></td><td><span class="uk">люблю</span></td><td>jeg liker</td></tr>
+    <tr><td><span class="uk">ти</span></td><td><span class="uk">любиш</span></td><td>du liker</td></tr>
+    <tr><td><span class="uk">він / вона</span></td><td><span class="uk">любить</span></td><td>han / hun liker</td></tr>
+    <tr><td><span class="uk">ми</span></td><td><span class="uk">любимо</span></td><td>vi liker</td></tr>
+    <tr><td><span class="uk">вони</span></td><td><span class="uk">люблять</span></td><td>de liker</td></tr>
+  </table>
+  <div class="tip-mini"><strong>Etter любити står substantivet i akkusativ.</strong> For hunkjønnsord betyr det: -а → -у, -я → -ю. Eksempel: <span class="uk">кава → каву</span>, <span class="uk">музика → музику</span>, <span class="uk">газета → газету</span>.</div>
+
+  <h3>3. Verb fra teksten «У квартирі»</h3>
+  <table>
+    <tr><th>Infinitiv</th><th>Norsk</th><th>я-form</th><th>він/вона</th><th>вони</th></tr>
+    <tr><td><span class="uk">любити</span></td><td>å like</td><td><span class="uk">люблю</span></td><td><span class="uk">любить</span></td><td><span class="uk">люблять</span></td></tr>
+    <tr><td><span class="uk">сидіти</span></td><td>å sitte</td><td><span class="uk">сиджу</span></td><td><span class="uk">сидить</span></td><td><span class="uk">сидять</span></td></tr>
+    <tr><td><span class="uk">читати</span></td><td>å lese</td><td><span class="uk">читаю</span></td><td><span class="uk">читає</span></td><td><span class="uk">читають</span></td></tr>
+    <tr><td><span class="uk">працювати</span></td><td>å jobbe</td><td><span class="uk">працюю</span></td><td><span class="uk">працює</span></td><td><span class="uk">працюють</span></td></tr>
+    <tr><td><span class="uk">дивитися</span></td><td>å se / se på</td><td><span class="uk">дивлюся</span></td><td><span class="uk">дивиться</span></td><td><span class="uk">дивляться</span></td></tr>
+  </table>
+  <div class="tip-mini"><strong>Negasjon:</strong> sett <span class="uk">не</span> rett foran verbet. <span class="uk">Ми працюємо</span> → <span class="uk">Ми не працюємо.</span> &nbsp; <strong>Дивитися</strong> er et refleksivt verb — endelsen <em>-ся</em> følger med.</div>
+
+  <h3>4. Adjektiv — fire former</h3>
+  <p>Ukrainske adjektiver bøyer seg etter substantivets <strong>kjønn og tall</strong>. Spørsmålet er: <span class="uk">який? яка? яке? які?</span></p>
+  <table>
+    <tr><th>Spørsmål</th><th>Kjønn / tall</th><th>затишний (koselig)</th><th>приємний (hyggelig)</th><th>малий (liten)</th></tr>
+    <tr><td><span class="uk">Який?</span></td><td>m</td><td><span class="uk">затишний</span></td><td><span class="uk">приємний</span></td><td><span class="uk">малий</span></td></tr>
+    <tr><td><span class="uk">Яка?</span></td><td>f</td><td><span class="uk">затишна</span></td><td><span class="uk">приємна</span></td><td><span class="uk">мала</span></td></tr>
+    <tr><td><span class="uk">Яке?</span></td><td>n</td><td><span class="uk">затишне</span></td><td><span class="uk">приємне</span></td><td><span class="uk">мале</span></td></tr>
+    <tr><td><span class="uk">Які?</span></td><td>pl</td><td><span class="uk">затишні</span></td><td><span class="uk">приємні</span></td><td><span class="uk">малі</span></td></tr>
+  </table>
+  <p><strong>Mønster:</strong> -ий (m) → -а (f) → -е (n) → -і (pl). Adjektivet retter seg etter substantivet, ikke etter den som snakker.</p>
+</section>
+
+<!-- ============================================================
+     BLOKK A — LOKATIV
+     ============================================================ -->
+<div class="block-divider">
+  <div class="label">Blokk A · Місцевий відмінок</div>
+  <h2>Де? — у / на + lokativ</h2>
+</div>
+
+<!-- TASK 1 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">1</div>
+    <div class="task-title-box">
+      <h2>Sett ordet i lokativ</h2>
+      <div class="uk-title">Поставте слово у місцевий відмінок</div>
+      <div class="task-meta"><span class="pill">LOKATIV</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Endre ordet etter mønsteret.
+    <span class="uk-inst">Поставте слово у потрібну форму.</span>
+  </p>
+  <div class="audio-box">
+    <strong>Lyd 1 · Де? — у / на + lokativ</strong>
+    <audio controls preload="metadata">
+      <source src="audio/01_lokativ_de_u_na.mp3" type="audio/mpeg">
+      Nettleseren din støtter ikke lydavspilling.
+    </audio>
+    <div class="audio-note">Lytt til lokativfrasene. Gjenta hver frase høyt.</div>
+  </div>
+
+  <div class="model">
+    <div class="label">Modell</div>
+    <div class="uk-text">квартира → у квартирі</div>
+  </div>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt"><span class="uk">квартира</span> → Ми у <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt"><span class="uk">кімната</span> → Телевізор у <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt"><span class="uk">кухня</span> → Мама на <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt"><span class="uk">стіл</span> → Газета на <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt"><span class="uk">вітальня</span> → Диван у <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">6.</div><div class="ex-prompt"><span class="uk">місто</span> → Ми у <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">7.</div><div class="ex-prompt"><span class="uk">ванна</span> → Тато у <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">8.</div><div class="ex-prompt"><span class="uk">робота</span> → Микола на <input type="text" class="short">.</div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans1', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans1">
+    <strong>Fasit:</strong> 1. <code>квартирі</code> · 2. <code>кімнаті</code> · 3. <code>кухні</code> · 4. <code>столі</code> · 5. <code>вітальні</code> · 6. <code>місті</code> · 7. <code>ванні</code> · 8. <code>роботі</code>
+  </div>
+</section>
+
+<!-- TASK 2 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">2</div>
+    <div class="task-title-box">
+      <h2>Velg preposisjon: у eller на</h2>
+      <div class="uk-title">Виберіть прийменник</div>
+      <div class="task-meta"><span class="pill">PREPOSISJON</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Skriv <span class="uk">у</span> eller <span class="uk">на</span>.
+    <span class="uk-inst">Напишіть «у» або «на».</span>
+  </p>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt">Ми <input type="text" class="tiny"> квартирі.</div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt">Газета <input type="text" class="tiny"> столі.</div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt">Мама <input type="text" class="tiny"> кухні.</div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt">Телевізор <input type="text" class="tiny"> вітальні.</div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt">Книжка <input type="text" class="tiny"> кімнаті.</div></div>
+    <div class="ex-row"><div class="ex-num">6.</div><div class="ex-prompt">Тато <input type="text" class="tiny"> роботі.</div></div>
+    <div class="ex-row"><div class="ex-num">7.</div><div class="ex-prompt">Лампа <input type="text" class="tiny"> столі.</div></div>
+    <div class="ex-row"><div class="ex-num">8.</div><div class="ex-prompt">Анна <input type="text" class="tiny"> місті.</div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans2', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans2">
+    <strong>Fasit:</strong> 1. <code>у</code> · 2. <code>на</code> · 3. <code>на</code> · 4. <code>у</code> · 5. <code>у</code> · 6. <code>на</code> · 7. <code>на</code> · 8. <code>у</code>
+  </div>
+</section>
+
+<!-- TASK 3 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">3</div>
+    <div class="task-title-box">
+      <h2>Svar på spørsmålet «Де?»</h2>
+      <div class="uk-title">Дайте відповідь на питання «Де?»</div>
+      <div class="task-meta"><span class="pill">SVAR</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Skriv en hel setning.
+    <span class="uk-inst">Напишіть повне речення.</span>
+  </p>
+  <div class="model">
+    <div class="label">Modell</div>
+    <div class="uk-text">— Де ти? (кімната) → Я у кімнаті.</div>
+  </div>
+  <div class="audio-box">
+    <strong>Lyd 2 · Де? — spørsmål og svar</strong>
+    <audio controls preload="metadata">
+      <source src="audio/02_de_sporsmal_svar.mp3" type="audio/mpeg">
+      Nettleseren din støtter ikke lydavspilling.
+    </audio>
+    <div class="audio-note">Lytt til spørsmålet og svaret. Skriv deretter egne svar.</div>
+  </div>
+
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt"><span class="uk">Де телевізор?</span> <em>(вітальня)</em> <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt"><span class="uk">Де газета?</span> <em>(стіл)</em> <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt"><span class="uk">Де мама?</span> <em>(кухня)</em> <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt"><span class="uk">Де ти?</span> <em>(квартира)</em> <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt"><span class="uk">Де Микола?</span> <em>(місто)</em> <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">6.</div><div class="ex-prompt"><span class="uk">Де книжка?</span> <em>(кімната)</em> <input type="text" class="xlong"></div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans3', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans3">
+    <strong>Fasit:</strong><br>
+    1. <code>Телевізор у вітальні.</code> · 2. <code>Газета на столі.</code> · 3. <code>Мама на кухні.</code><br>
+    4. <code>Я у квартирі.</code> · 5. <code>Микола у місті.</code> · 6. <code>Книжка у кімнаті.</code>
+  </div>
+</section>
+
+<!-- TASK 4 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">4</div>
+    <div class="task-title-box">
+      <h2>Oversett til ukrainsk</h2>
+      <div class="uk-title">Перекладіть українською</div>
+      <div class="task-meta"><span class="pill">OVERSETT</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Oversett setningene.
+    <span class="uk-inst">Перекладіть речення.</span>
+  </p>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt">Vi er i leiligheten. → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt">TV-en er i stuen. → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt">Avisen er på bordet. → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt">Mamma er på kjøkkenet. → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt">Jeg er i rommet. → <input type="text" class="xlong"></div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans4', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans4">
+    <strong>Fasit:</strong><br>
+    1. <code>Ми у квартирі.</code> · 2. <code>Телевізор у вітальні.</code> · 3. <code>Газета на столі.</code><br>
+    4. <code>Мама на кухні.</code> · 5. <code>Я у кімнаті.</code>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     BLOKK B — ЛЮБИТИ + INFINITIV/SUBSTANTIV
+     ============================================================ -->
+<div class="block-divider">
+  <div class="label">Blokk B · Любити</div>
+  <h2>Любити + infinitiv / substantiv</h2>
+</div>
+
+<!-- TASK 5 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">5</div>
+    <div class="task-title-box">
+      <h2>Sett inn riktig form av любити</h2>
+      <div class="uk-title">Поставте дієслово «любити»</div>
+      <div class="task-meta"><span class="pill">BØYING</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Bruk: <span class="uk">люблю · любиш · любить · любимо · люблять</span>.
+    <span class="uk-inst">Використайте слова з рамки.</span>
+  </p>
+  <div class="audio-box">
+    <strong>Lyd 3 · Любити — former og setninger</strong>
+    <audio controls preload="metadata">
+      <source src="audio/03_liubyty_forms.mp3" type="audio/mpeg">
+      Nettleseren din støtter ikke lydavspilling.
+    </audio>
+    <div class="audio-note">Lytt til formene люблю, любиш, любить, любимо, люблять.</div>
+  </div>
+
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt">Я <input type="text" class="short"> читати.</div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt">Ми <input type="text" class="short"> сидіти у вітальні.</div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt">Вони <input type="text" class="short"> дивитися телевізор.</div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt">Микола <input type="text" class="short"> каву.</div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt">Ти <input type="text" class="short"> музику?</div></div>
+    <div class="ex-row"><div class="ex-num">6.</div><div class="ex-prompt">Брат і сестра <input type="text" class="short"> відпочивати.</div></div>
+    <div class="ex-row"><div class="ex-num">7.</div><div class="ex-prompt">Я <input type="text" class="short"> газету.</div></div>
+    <div class="ex-row"><div class="ex-num">8.</div><div class="ex-prompt">Ми <input type="text" class="short"> квартиру.</div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans5', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans5">
+    <strong>Fasit:</strong> 1. <code>люблю</code> · 2. <code>любимо</code> · 3. <code>люблять</code> · 4. <code>любить</code> · 5. <code>любиш</code> · 6. <code>люблять</code> · 7. <code>люблю</code> · 8. <code>любимо</code>
+  </div>
+</section>
+
+<!-- TASK 6 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">6</div>
+    <div class="task-title-box">
+      <h2>Infinitiv eller substantiv?</h2>
+      <div class="uk-title">Інфінітив чи іменник?</div>
+      <div class="task-meta"><span class="pill">KLASSIFISER</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Skriv <strong>inf</strong> (infinitiv) eller <strong>subst</strong> (substantiv) etter любити.
+    <span class="uk-inst">Напишіть «inf» або «subst».</span>
+  </p>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt"><span class="uk">Я люблю читати.</span> → <input type="text" class="tiny"></div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt"><span class="uk">Ми любимо каву.</span> → <input type="text" class="tiny"></div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt"><span class="uk">Вони люблять дивитися телевізор.</span> → <input type="text" class="tiny"></div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt"><span class="uk">Микола любить газету.</span> → <input type="text" class="tiny"></div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt"><span class="uk">Анна любить сидіти на дивані.</span> → <input type="text" class="tiny"></div></div>
+    <div class="ex-row"><div class="ex-num">6.</div><div class="ex-prompt"><span class="uk">Ми любимо музику.</span> → <input type="text" class="tiny"></div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans6', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans6">
+    <strong>Fasit:</strong> 1. <code>inf</code> · 2. <code>subst</code> · 3. <code>inf</code> · 4. <code>subst</code> · 5. <code>inf</code> · 6. <code>subst</code>
+  </div>
+</section>
+
+<!-- TASK 7 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">7</div>
+    <div class="task-title-box">
+      <h2>Velg riktig form (a eller b)</h2>
+      <div class="uk-title">Виберіть правильну форму</div>
+      <div class="task-meta"><span class="pill">VALG</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Velg riktig alternativ.
+    <span class="uk-inst">Напишіть «a» або «b».</span>
+  </p>
+  <div class="mc-question">
+    <div class="q">1. <span class="uk">Ми любимо ____.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q7_1"> a) <span class="uk">читати</span></label>
+      <label class="mc-option"><input type="radio" name="q7_1"> b) <span class="uk">читаємо</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">2. <span class="uk">Я люблю ____.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q7_2"> a) <span class="uk">кава</span></label>
+      <label class="mc-option"><input type="radio" name="q7_2"> b) <span class="uk">каву</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">3. <span class="uk">Вони люблять ____ телевізор.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q7_3"> a) <span class="uk">дивитися</span></label>
+      <label class="mc-option"><input type="radio" name="q7_3"> b) <span class="uk">дивляться</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">4. <span class="uk">Микола любить ____.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q7_4"> a) <span class="uk">газету</span></label>
+      <label class="mc-option"><input type="radio" name="q7_4"> b) <span class="uk">газета</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">5. <span class="uk">Ми любимо ____ у вітальні.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q7_5"> a) <span class="uk">сидимо</span></label>
+      <label class="mc-option"><input type="radio" name="q7_5"> b) <span class="uk">сидіти</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">6. <span class="uk">Вони люблять ____.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q7_6"> a) <span class="uk">музика</span></label>
+      <label class="mc-option"><input type="radio" name="q7_6"> b) <span class="uk">музику</span></label>
+    </div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans7', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans7">
+    <strong>Fasit:</strong> 1. <code>a) читати</code> · 2. <code>b) каву</code> · 3. <code>a) дивитися</code> · 4. <code>a) газету</code> · 5. <code>b) сидіти</code> · 6. <code>b) музику</code>
+  </div>
+</section>
+
+<!-- TASK 8 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">8</div>
+    <div class="task-title-box">
+      <h2>Bygg setninger</h2>
+      <div class="uk-title">Побудуйте речення</div>
+      <div class="task-meta"><span class="pill">BYGG</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Lag en setning av ordene.
+    <span class="uk-inst">Складіть речення.</span>
+  </p>
+  <div class="model">
+    <div class="label">Modell</div>
+    <div class="uk-text">я / любити / читати → Я люблю читати.</div>
+  </div>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt"><span class="uk">ми / любити / сидіти</span> → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt"><span class="uk">вони / любити / дивитися телевізор</span> → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt"><span class="uk">Микола / любити / кава</span> → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt"><span class="uk">Анна / любити / музика</span> → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt"><span class="uk">брат і сестра / любити / відпочивати</span> → <input type="text" class="xlong"></div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans8', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans8">
+    <strong>Fasit:</strong><br>
+    1. <code>Ми любимо сидіти.</code> · 2. <code>Вони люблять дивитися телевізор.</code><br>
+    3. <code>Микола любить каву.</code> · 4. <code>Анна любить музику.</code><br>
+    5. <code>Брат і сестра люблять відпочивати.</code>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     BLOKK C — VERB FRA TEKSTEN
+     ============================================================ -->
+<div class="block-divider">
+  <div class="label">Blokk C · Дієслова з тексту</div>
+  <h2>Verb: сидіти, читати, працювати, дивитися</h2>
+</div>
+
+<!-- TASK 9 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">9</div>
+    <div class="task-title-box">
+      <h2>Match verb og oversettelse</h2>
+      <div class="uk-title">З'єднайте дієслово з перекладом</div>
+      <div class="task-meta"><span class="pill">VOKABULAR</span></div>
+    </div>
+  </div>
+  <div class="audio-box">
+    <strong>Lyd 5 · Verb fra teksten — mønster</strong>
+    <audio controls preload="metadata">
+      <source src="audio/05_verbs_from_text_patterns.mp3" type="audio/mpeg">
+      Nettleseren din støtter ikke lydavspilling.
+    </audio>
+    <div class="audio-note">Lytt til verbmønstrene før du gjør verboppgavene.</div>
+  </div>
+
+  <p class="task-instruction">
+    Skriv bokstaven (a–e).
+    <span class="uk-inst">Напишіть літеру.</span>
+  </p>
+  <table class="task-table">
+    <tr><th>Verb</th><th>Bokstav</th><th></th><th>Oversettelse</th></tr>
+    <tr><td class="uk">1. любити</td><td><input type="text" class="tiny"></td><td></td><td>a) å lese</td></tr>
+    <tr><td class="uk">2. сидіти</td><td><input type="text" class="tiny"></td><td></td><td>b) å se / se på</td></tr>
+    <tr><td class="uk">3. читати</td><td><input type="text" class="tiny"></td><td></td><td>c) å sitte</td></tr>
+    <tr><td class="uk">4. працювати</td><td><input type="text" class="tiny"></td><td></td><td>d) å jobbe</td></tr>
+    <tr><td class="uk">5. дивитися</td><td><input type="text" class="tiny"></td><td></td><td>e) å like / elske</td></tr>
+  </table>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans9', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans9">
+    <strong>Fasit:</strong> 1-<code>e</code> · 2-<code>c</code> · 3-<code>a</code> · 4-<code>d</code> · 5-<code>b</code>
+  </div>
+</section>
+
+<!-- TASK 10 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">10</div>
+    <div class="task-title-box">
+      <h2>Sett verbet i riktig form</h2>
+      <div class="uk-title">Поставте дієслово у правильну форму</div>
+      <div class="task-meta"><span class="pill">BØYING</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Bruk infinitiven i parentes.
+    <span class="uk-inst">Використайте інфінітив з дужок.</span>
+  </p>
+  <div class="audio-box">
+    <strong>Lyd 6 · Verb i setninger og negasjon</strong>
+    <audio controls preload="metadata">
+      <source src="audio/06_verbs_sentences_negative_translation.mp3" type="audio/mpeg">
+      Nettleseren din støtter ikke lydavspilling.
+    </audio>
+    <div class="audio-note">Lytt til setningene. Bruk dem som modell for oppgave 10–12.</div>
+  </div>
+
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt">Ми <input type="text" class="short"> читати. <em>(любити)</em></div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt">Вони <input type="text" class="short"> удома. <em>(працювати)</em></div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt">Микола <input type="text" class="short"> телевізор. <em>(дивитися)</em></div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt">Я <input type="text" class="short"> газету. <em>(читати)</em></div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt">Ми <input type="text" class="short"> у вітальні. <em>(сидіти)</em></div></div>
+    <div class="ex-row"><div class="ex-num">6.</div><div class="ex-prompt">Брат і сестра <input type="text" class="short"> дивитися телевізор. <em>(любити)</em></div></div>
+    <div class="ex-row"><div class="ex-num">7.</div><div class="ex-prompt">Ти <input type="text" class="short"> книжку? <em>(читати)</em></div></div>
+    <div class="ex-row"><div class="ex-num">8.</div><div class="ex-prompt">Анна <input type="text" class="short"> на дивані. <em>(сидіти)</em></div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans10', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans10">
+    <strong>Fasit:</strong> 1. <code>любимо</code> · 2. <code>працюють</code> · 3. <code>дивиться</code> · 4. <code>читаю</code> · 5. <code>сидимо</code> · 6. <code>люблять</code> · 7. <code>читаєш</code> · 8. <code>сидить</code>
+  </div>
+</section>
+
+<!-- TASK 11 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">11</div>
+    <div class="task-title-box">
+      <h2>Gjør setningene negative</h2>
+      <div class="uk-title">Зробіть речення заперечними</div>
+      <div class="task-meta"><span class="pill">NEGASJON</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Sett <span class="uk">не</span> foran verbet.
+    <span class="uk-inst">Поставте «не» перед дієсловом.</span>
+  </p>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt"><span class="uk">Ми любимо читати.</span> → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt"><span class="uk">Вони працюють удома.</span> → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt"><span class="uk">Микола дивиться телевізор.</span> → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt"><span class="uk">Я читаю газету.</span> → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt"><span class="uk">Ми сидимо у вітальні.</span> → <input type="text" class="xlong"></div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans11', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans11">
+    <strong>Fasit:</strong><br>
+    1. <code>Ми не любимо читати.</code> · 2. <code>Вони не працюють удома.</code><br>
+    3. <code>Микола не дивиться телевізор.</code> · 4. <code>Я не читаю газету.</code><br>
+    5. <code>Ми не сидимо у вітальні.</code>
+  </div>
+</section>
+
+<!-- TASK 12 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">12</div>
+    <div class="task-title-box">
+      <h2>Oversett til ukrainsk</h2>
+      <div class="uk-title">Перекладіть українською</div>
+      <div class="task-meta"><span class="pill">OVERSETT</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Oversett setningene.
+    <span class="uk-inst">Перекладіть речення.</span>
+  </p>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt">Vi liker å lese. → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt">Vi liker å sitte. → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt">De jobber hjemme. → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt">De liker å se på TV. → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt">Mykola sitter i stuen. → <input type="text" class="xlong"></div></div>
+    <div class="ex-row"><div class="ex-num">6.</div><div class="ex-prompt">Bror og søster leser avisen. → <input type="text" class="xlong"></div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans12', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans12">
+    <strong>Fasit:</strong><br>
+    1. <code>Ми любимо читати.</code> · 2. <code>Ми любимо сидіти.</code><br>
+    3. <code>Вони працюють удома.</code> · 4. <code>Вони люблять дивитися телевізор.</code><br>
+    5. <code>Микола сидить у вітальні.</code> · 6. <code>Брат і сестра читають газету.</code>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     BLOKK D — ADJEKTIV
+     ============================================================ -->
+<div class="block-divider">
+  <div class="label">Blokk D · Прикметники</div>
+  <h2>Adjektiv: затишний · приємний · малий</h2>
+</div>
+
+<!-- TASK 13 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">13</div>
+    <div class="task-title-box">
+      <h2>Skriv riktig form</h2>
+      <div class="uk-title">Складіть словосполучення</div>
+      <div class="task-meta"><span class="pill">FIRE FORMER</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Velg riktig form: -ий (m) · -а (f) · -е (n) · -і (pl).
+    <span class="uk-inst">Виберіть правильну форму.</span>
+  </p>
+  <div class="audio-box">
+    <strong>Lyd 7 · Adjektiv — який / яка / яке / які</strong>
+    <audio controls preload="metadata">
+      <source src="audio/07_adjectives_forms.mp3" type="audio/mpeg">
+      Nettleseren din støtter ikke lydavspilling.
+    </audio>
+    <div class="audio-note">Lytt til adjektivformene før du fyller inn.</div>
+  </div>
+
+  <h3 style="font-size:16px;color:var(--berry);margin:12px 0 6px">1. <span class="uk">затишний / затишна / затишне / затишні</span></h3>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">квартира</span></div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">кімната</span></div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">дім</span></div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">Осло</span></div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">кімнати</span></div></div>
+  </div>
+  <h3 style="font-size:16px;color:var(--berry);margin:16px 0 6px">2. <span class="uk">приємний / приємна / приємне / приємні</span></h3>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">6.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">брат</span></div></div>
+    <div class="ex-row"><div class="ex-num">7.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">сестра</span></div></div>
+    <div class="ex-row"><div class="ex-num">8.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">Осло</span></div></div>
+    <div class="ex-row"><div class="ex-num">9.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">брат і сестра</span></div></div>
+  </div>
+  <h3 style="font-size:16px;color:var(--berry);margin:16px 0 6px">3. <span class="uk">малий / мала / мале / малі</span></h3>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">10.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">кімната</span></div></div>
+    <div class="ex-row"><div class="ex-num">11.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">кухня</span></div></div>
+    <div class="ex-row"><div class="ex-num">12.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">вікно</span></div></div>
+    <div class="ex-row"><div class="ex-num">13.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">телевізор</span></div></div>
+    <div class="ex-row"><div class="ex-num">14.</div><div class="ex-prompt"><input type="text" class="short"> <span class="uk">кімнати</span></div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans13', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans13">
+    <strong>1.</strong> <code>затишна квартира · затишна кімната · затишний дім · затишне Осло · затишні кімнати</code><br>
+    <strong>2.</strong> <code>приємний брат · приємна сестра · приємне Осло · приємні брат і сестра</code><br>
+    <strong>3.</strong> <code>мала кімната · мала кухня · мале вікно · малий телевізор · малі кімнати</code>
+  </div>
+</section>
+
+<!-- TASK 14 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">14</div>
+    <div class="task-title-box">
+      <h2>Velg riktig form</h2>
+      <div class="uk-title">Виберіть правильну форму</div>
+      <div class="task-meta"><span class="pill">VALG</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Skriv bokstaven (a, b eller c).
+    <span class="uk-inst">Напишіть літеру.</span>
+  </p>
+  <div class="mc-question">
+    <div class="q">1. <span class="uk">Це ____ квартира.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q14_1"> a) <span class="uk">затишний</span></label>
+      <label class="mc-option"><input type="radio" name="q14_1"> b) <span class="uk">затишна</span></label>
+      <label class="mc-option"><input type="radio" name="q14_1"> c) <span class="uk">затишне</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">2. <span class="uk">Це ____ кімната.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q14_2"> a) <span class="uk">мала</span></label>
+      <label class="mc-option"><input type="radio" name="q14_2"> b) <span class="uk">малий</span></label>
+      <label class="mc-option"><input type="radio" name="q14_2"> c) <span class="uk">мале</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">3. <span class="uk">Це ____ телевізор.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q14_3"> a) <span class="uk">малий</span></label>
+      <label class="mc-option"><input type="radio" name="q14_3"> b) <span class="uk">мала</span></label>
+      <label class="mc-option"><input type="radio" name="q14_3"> c) <span class="uk">мале</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">4. <span class="uk">Це ____ брат.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q14_4"> a) <span class="uk">приємна</span></label>
+      <label class="mc-option"><input type="radio" name="q14_4"> b) <span class="uk">приємний</span></label>
+      <label class="mc-option"><input type="radio" name="q14_4"> c) <span class="uk">приємне</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">5. <span class="uk">Це ____ сестра.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q14_5"> a) <span class="uk">приємний</span></label>
+      <label class="mc-option"><input type="radio" name="q14_5"> b) <span class="uk">приємна</span></label>
+      <label class="mc-option"><input type="radio" name="q14_5"> c) <span class="uk">приємне</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">6. <span class="uk">Це ____ брат і сестра.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q14_6"> a) <span class="uk">приємний</span></label>
+      <label class="mc-option"><input type="radio" name="q14_6"> b) <span class="uk">приємна</span></label>
+      <label class="mc-option"><input type="radio" name="q14_6"> c) <span class="uk">приємні</span></label>
+    </div>
+  </div>
+  <div class="mc-question">
+    <div class="q">7. <span class="uk">Це ____ кімнати.</span></div>
+    <div class="mc-options">
+      <label class="mc-option"><input type="radio" name="q14_7"> a) <span class="uk">малі</span></label>
+      <label class="mc-option"><input type="radio" name="q14_7"> b) <span class="uk">мала</span></label>
+      <label class="mc-option"><input type="radio" name="q14_7"> c) <span class="uk">мале</span></label>
+    </div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans14', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans14">
+    <strong>Fasit:</strong> 1. <code>b</code> · 2. <code>a</code> · 3. <code>a</code> · 4. <code>b</code> · 5. <code>b</code> · 6. <code>c</code> · 7. <code>a</code>
+  </div>
+</section>
+
+<!-- TASK 15 -->
+<section class="task">
+  <div class="task-header">
+    <div class="task-num">15</div>
+    <div class="task-title-box">
+      <h2>Spørsmål og svar — який / яка / яке / які?</h2>
+      <div class="uk-title">Питання і відповідь</div>
+      <div class="task-meta"><span class="pill">SVAR</span></div>
+    </div>
+  </div>
+  <p class="task-instruction">
+    Svar med passende adjektiv (siste form bestemt av substantivet).
+    <span class="uk-inst">Дайте відповідь з прикметником у правильній формі.</span>
+  </p>
+  <div class="audio-box">
+    <strong>Lyd 8 · Spørsmål og svar med adjektiv</strong>
+    <audio controls preload="metadata">
+      <source src="audio/08_adjectives_questions_answers.mp3" type="audio/mpeg">
+      Nettleseren din støtter ikke lydavspilling.
+    </audio>
+    <div class="audio-note">Lytt til spørsmålene og svarene. Svar deretter selv.</div>
+  </div>
+
+  <div class="word-bank">
+    <span class="pill">затишна</span><span class="pill">приємна</span><span class="pill">мала</span><span class="pill">малий</span><span class="pill">приємний</span><span class="pill">приємні</span><span class="pill">мале</span>
+  </div>
+  <div class="exercise">
+    <div class="ex-row"><div class="ex-num">1.</div><div class="ex-prompt"><span class="uk">Квартира яка?</span> → Квартира <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">2.</div><div class="ex-prompt"><span class="uk">Кімната яка?</span> → Кімната <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">3.</div><div class="ex-prompt"><span class="uk">Кухня яка?</span> → Кухня <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">4.</div><div class="ex-prompt"><span class="uk">Телевізор який?</span> → Телевізор <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">5.</div><div class="ex-prompt"><span class="uk">Брат який?</span> → Брат <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">6.</div><div class="ex-prompt"><span class="uk">Сестра яка?</span> → Сестра <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">7.</div><div class="ex-prompt"><span class="uk">Вікно яке?</span> → Вікно <input type="text" class="short">.</div></div>
+    <div class="ex-row"><div class="ex-num">8.</div><div class="ex-prompt"><span class="uk">Брат і сестра які?</span> → Брат і сестра <input type="text" class="short">.</div></div>
+  </div>
+  <button class="answer-key-toggle" onclick="toggleAnswer('ans15', this)">Vis fasit ↓</button>
+  <div class="answer-key" id="ans15">
+    <strong>Mulige svar:</strong> 1. <code>затишна</code> · 2. <code>мала</code> · 3. <code>затишна</code> · 4. <code>малий</code> · 5. <code>приємний</code> · 6. <code>приємна</code> · 7. <code>мале</code> · 8. <code>приємні</code>
+  </div>
+</section>
+
+
+<!-- ====================== VOCABULARY ====================== -->
+<section class="vocab">
+  <h2>Ordliste · Слова</h2>
+  <p style="color:var(--muted); font-size:14px; margin-bottom:12px;">
+    <strong>kjønn:</strong>
+    m = <span style="color:#0057B7">hankjønn</span> ·
+    f = <span style="color:#C2185B">hunkjønn</span> ·
+    n = <span style="color:#00897B">intetkjønn</span> ·
+    pl = <span style="color:#6A1B9A">flertall</span>
+  </p>
+
+  <h3>Substantiv · Іменники</h3>
+  <table>
+    <thead><tr><th>Українська</th><th>Norsk</th><th>kjønn</th></tr></thead>
+    <tbody>
+      <!-- Hjemmet / rommene -->
+      <tr><td class="uk">квартира</td><td>leilighet</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">дім</td><td>hjem / hus</td><td class="kjonn m">m</td></tr>
+      <tr><td class="uk">кімната</td><td>rom</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">вітальня</td><td>stue</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">кухня</td><td>kjøkken</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">ванна</td><td>bad</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">робота</td><td>arbeid / jobb</td><td class="kjonn f">f</td></tr>
+      <!-- Møbler / ting -->
+      <tr><td class="uk">стіл</td><td>bord</td><td class="kjonn m">m</td></tr>
+      <tr><td class="uk">диван</td><td>sofa</td><td class="kjonn m">m</td></tr>
+      <tr><td class="uk">крісло</td><td>lenestol</td><td class="kjonn n">n</td></tr>
+      <tr><td class="uk">телевізор</td><td>TV</td><td class="kjonn m">m</td></tr>
+      <tr><td class="uk">вікно</td><td>vindu</td><td class="kjonn n">n</td></tr>
+      <tr><td class="uk">лампа</td><td>lampe</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">книжка / книга</td><td>bok</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">газета</td><td>avis</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">журнал</td><td>magasin</td><td class="kjonn m">m</td></tr>
+      <!-- Mat / drikke -->
+      <tr><td class="uk">кава</td><td>kaffe</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">чай</td><td>te</td><td class="kjonn m">m</td></tr>
+      <tr><td class="uk">музика</td><td>musikk</td><td class="kjonn f">f</td></tr>
+      <!-- Familie / personer -->
+      <tr><td class="uk">брат</td><td>bror</td><td class="kjonn m">m</td></tr>
+      <tr><td class="uk">сестра</td><td>søster</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">мама</td><td>mamma</td><td class="kjonn f">f</td></tr>
+      <tr><td class="uk">тато</td><td>pappa</td><td class="kjonn m">m</td></tr>
+      <tr><td class="uk">сім'я</td><td>familie</td><td class="kjonn f">f</td></tr>
+      <!-- Steder -->
+      <tr><td class="uk">місто</td><td>by</td><td class="kjonn n">n</td></tr>
+      <tr><td class="uk">Київ</td><td>Kyiv</td><td class="kjonn m">m</td></tr>
+      <tr><td class="uk">Осло</td><td>Oslo</td><td class="kjonn n">n</td></tr>
+      <!-- Spørreord -->
+      <tr><td class="uk">Де?</td><td>Hvor?</td><td class="kjonn">—</td></tr>
+      <tr><td class="uk">Який / Яка / Яке / Які?</td><td>Hvilken? (m/f/n/pl)</td><td class="kjonn">—</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Verb · Дієслова</h3>
+  <table>
+    <thead><tr><th>Українська (infinitiv)</th><th>Norsk</th><th>я-form</th></tr></thead>
+    <tbody>
+      <tr><td class="uk">любити</td><td>å like / å elske</td><td><span class="uk">я люблю</span></td></tr>
+      <tr><td class="uk">сидіти</td><td>å sitte</td><td><span class="uk">я сиджу</span></td></tr>
+      <tr><td class="uk">читати</td><td>å lese</td><td><span class="uk">я читаю</span></td></tr>
+      <tr><td class="uk">писати</td><td>å skrive</td><td><span class="uk">я пишу</span></td></tr>
+      <tr><td class="uk">працювати</td><td>å jobbe / arbeide</td><td><span class="uk">я працюю</span></td></tr>
+      <tr><td class="uk">дивитися</td><td>å se / se på (refleksivt)</td><td><span class="uk">я дивлюся</span></td></tr>
+      <tr><td class="uk">відпочивати</td><td>å hvile / slappe av</td><td><span class="uk">я відпочиваю</span></td></tr>
+      <tr><td class="uk">бути</td><td>å være</td><td><span class="uk">(я є — sjelden brukt)</span></td></tr>
+      <tr><td class="uk">йти / іти</td><td>å gå (nå)</td><td><span class="uk">я йду / іду</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>Adjektiv · Прикметники</h3>
+  <table>
+    <thead><tr><th>Українська (4 former)</th><th>Norsk</th></tr></thead>
+    <tbody>
+      <tr><td><span class="uk">затишний · затишна · затишне · затишні</span></td><td>koselig</td></tr>
+      <tr><td><span class="uk">приємний · приємна · приємне · приємні</span></td><td>hyggelig</td></tr>
+      <tr><td><span class="uk">малий · мала · мале · малі</span></td><td>liten</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="mantra">Крок за кроком. Steg for steg.</div>
+  <p>Hjemmelekse 5 · Lokativ · любити · verb og adjektiv</p>
+</footer>
+
+</div>
+
+<!-- FLOATING UKRAINIAN KEYBOARD -->
+<div class="floating-keyboard" id="ukKeyboard">
+  <button class="keyboard-toggle" type="button" onclick="toggleKeyboard()">⌨ Українська клавіатура</button>
+  <div class="keyboard-panel" id="keyboardPanel">
+    <div class="keyboard-help">Klikk først i et skrivefelt. Velg deretter ukrainske bokstaver her.</div>
+    <div id="keyboardRows"></div>
+  </div>
+</div>
+
+<script>
+  function toggleAnswer(id, btn) {
+    const el = document.getElementById(id);
+    if (!el || !btn) return;
+    if (el.classList.contains('shown')) {
+      el.classList.remove('shown');
+      btn.textContent = btn.textContent.replace('Skjul', 'Vis').replace('↑', '↓');
+    } else {
+      el.classList.add('shown');
+      btn.textContent = btn.textContent.replace('Vis', 'Skjul').replace('↓', '↑');
+    }
+  }
+  document.querySelectorAll('input[type="text"], textarea').forEach((el, i) => {
+    el.addEventListener('focus', () => setActiveTextField(el));
+    el.addEventListener('click', () => setActiveTextField(el));
+    const key = 'hw5_' + (el.name || 'i' + i);
+    try {
+      const saved = sessionStorage.getItem(key);
+      if (saved) el.value = saved;
+      el.addEventListener('input', () => { try { sessionStorage.setItem(key, el.value); } catch(e) {} });
+    } catch(e) {}
+  });
+  document.querySelectorAll('input[type="radio"]').forEach((el) => {
+    const key = 'hw5_' + el.name + '_' + (el.parentElement?.textContent?.trim().slice(0,3) || '');
+    try {
+      const saved = sessionStorage.getItem(key);
+      if (saved === 'true') el.checked = true;
+      el.addEventListener('change', () => { try { sessionStorage.setItem(key, el.checked); } catch(e) {} });
+    } catch(e) {}
+  });
+  let activeTextField = null;
+  let keyboardUppercase = false;
+  const ukrainianKeyboardRows = [
+    ['а','б','в','г','ґ','д','е','є','ж','з'],
+    ['и','і','ї','й','к','л','м','н','о','п'],
+    ['р','с','т','у','ф','х','ц','ч','ш','щ'],
+    ['ь','ю','я']
+  ];
+  function renderKeyboard() {
+    const holder = document.getElementById('keyboardRows');
+    if (!holder) return;
+    holder.innerHTML = '';
+    ukrainianKeyboardRows.forEach((row) => {
+      const rowEl = document.createElement('div');
+      rowEl.className = 'keyboard-row';
+      row.forEach((letter) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        const char = keyboardUppercase ? letter.toUpperCase() : letter;
+        button.textContent = char;
+        button.addEventListener('click', () => insertChar(char));
+        rowEl.appendChild(button);
+      });
+      holder.appendChild(rowEl);
+    });
+    const controlRow = document.createElement('div');
+    controlRow.className = 'keyboard-row';
+    const shiftButton = document.createElement('button');
+    shiftButton.type = 'button';
+    shiftButton.className = 'keyboard-wide';
+    shiftButton.textContent = keyboardUppercase ? 'а/А' : 'А/а';
+    shiftButton.addEventListener('click', toggleKeyboardCase);
+    controlRow.appendChild(shiftButton);
+    const spaceButton = document.createElement('button');
+    spaceButton.type = 'button';
+    spaceButton.className = 'keyboard-wide';
+    spaceButton.textContent = 'пробіл';
+    spaceButton.addEventListener('click', () => insertChar(' '));
+    controlRow.appendChild(spaceButton);
+    ['.', ',', '?', '!', '\u2019', '-'].forEach((symbol) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = symbol;
+      button.addEventListener('click', () => insertChar(symbol));
+      controlRow.appendChild(button);
+    });
+    const deleteButton = document.createElement('button');
+    deleteButton.type = 'button';
+    deleteButton.className = 'keyboard-wide';
+    deleteButton.textContent = '\u232B';
+    deleteButton.addEventListener('click', deleteChar);
+    controlRow.appendChild(deleteButton);
+    holder.appendChild(controlRow);
+  }
+  function setActiveTextField(el) { activeTextField = el; }
+  function toggleKeyboard() {
+    const panel = document.getElementById('keyboardPanel');
+    if (!panel) return;
+    panel.classList.toggle('open');
+  }
+  function toggleKeyboardCase() { keyboardUppercase = !keyboardUppercase; renderKeyboard(); }
+  function insertChar(char) {
+    if (!activeTextField) return;
+    const start = activeTextField.selectionStart ?? activeTextField.value.length;
+    const end = activeTextField.selectionEnd ?? activeTextField.value.length;
+    const value = activeTextField.value;
+    activeTextField.value = value.slice(0, start) + char + value.slice(end);
+    activeTextField.focus();
+    activeTextField.selectionStart = activeTextField.selectionEnd = start + char.length;
+    activeTextField.dispatchEvent(new Event('input'));
+  }
+  function deleteChar() {
+    if (!activeTextField) return;
+    const start = activeTextField.selectionStart ?? activeTextField.value.length;
+    const end = activeTextField.selectionEnd ?? activeTextField.value.length;
+    const value = activeTextField.value;
+    if (start !== end) {
+      activeTextField.value = value.slice(0, start) + value.slice(end);
+      activeTextField.selectionStart = activeTextField.selectionEnd = start;
+    } else if (start > 0) {
+      activeTextField.value = value.slice(0, start - 1) + value.slice(end);
+      activeTextField.selectionStart = activeTextField.selectionEnd = start - 1;
+    }
+    activeTextField.focus();
+    activeTextField.dispatchEvent(new Event('input'));
+  }
+  renderKeyboard();
+</script>
+
+</body>
+</html>
